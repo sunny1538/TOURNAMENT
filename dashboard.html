@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>GameZone</h2>
+  <nav>
+    <span id="userEmail"></span>
+    <a href="admin.html">Admin</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </nav>
+</header>
+
+<div class="dashboard">
+
+  <!-- WALLET -->
+  <div class="wallet">
+    <h3>Balance: <span id="balance">0</span> Coins</h3>
+
+    <input type="number" id="amount" placeholder="Enter amount"><br><br>
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+  </div>
+
+  <!-- TOURNAMENTS -->
+  <h2>Tournaments</h2>
+
+  <div class="tournament">
+    <h3>BGMI Tournament</h3>
+    <p>Entry Fee: 100</p>
+    <button onclick="join()">Join</button>
+  </div>
+
+  <div class="tournament">
+    <h3>Free Fire Tournament</h3>
+    <p>Entry Fee: 50</p>
+    <button onclick="join2()">Join</button>
+  </div>
+
+  <div class="tournament">
+    <h3>COD Tournament</h3>
+    <p>Entry Fee: 150</p>
+    <button onclick="join3()">Join</button>
+  </div>
+
+  <!-- LEADERBOARD -->
+  <h2>Leaderboard</h2>
+  <ul id="leaderboard"></ul>
+
+  <!-- HISTORY -->
+  <h2>Transaction History</h2>
+  <ul id="history"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
